@@ -20,3 +20,14 @@ export interface Student {
 //Java Hibernate
 //php Eloquet
 //python Django ORM,sqlchemy
+/* id: number;
+ // nombres: string;
+  //apellidos: string;
+  matricula: string;
+  empresa: string;
+  area: string;
+  horas: number;
+  modalidad: 'PRESENCIAL' | 'REMOTA' | 'HIBRIDA';//cadena o numero
+  
+  email: string;
+  estado:'PENDIENTE' | 'APROBADA' | 'RECHAZADA';*/

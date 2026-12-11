@@ -139,6 +139,9 @@ export class StudentsService implements OnModuleInit {
             promedioGeneral: Number(promedioGeneral.toFixed(2)),
         };
     }
+    async findByMatricula(matricula: string): Promise<StudentEntity | null> {
+  return this.studentsRepository.findOneBy({ matricula });
+}
 
 }
     /*findAll(): Student[] {

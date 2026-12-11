@@ -2,7 +2,8 @@ import { Student } from '../interfaces/student.interface.js';
 
 export const STUDENTS: Student[] = [
   {
-    id: 1,
+
+   id: 1,
     nombres: 'Roberth',
     apellidos: 'Melgar Balcazar',
     matricula: '2021001',
